@@ -1,0 +1,11 @@
+{
+  "apiKey": "98638857-1ca2-4885-8e3f-ceaaaa981f6a",
+  "useLocalInference": false,
+  "enableInlineEditorMode": false,
+  "enableInlineMathWidgets": true,
+  "enableBlockMathWidgets": true,
+  "hideRenderedInlineMath": true,
+  "hideRenderedBlockMath": true,
+  "immediateInlineUpdate": true,
+  "arrowKeyNavigation": true
+}

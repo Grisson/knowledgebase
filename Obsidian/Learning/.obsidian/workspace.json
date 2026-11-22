@@ -1,0 +1,277 @@
+{
+  "main": {
+    "id": "1fe45c4c2fd09962",
+    "type": "split",
+    "children": [
+      {
+        "id": "2238e6b99b2cad01",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6dee2f90b58ee79b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1cee9824d3aa1a2e",
+    "type": "split",
+    "children": [
+      {
+        "id": "62c973fc9728b2c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f1d20fb1991c4aeb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b9ef56056f16d361",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#Derivative",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "477c2178e73e06a7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d947190e8d5d7e8d",
+    "type": "split",
+    "children": [
+      {
+        "id": "58af0127edb14288",
+        "type": "tabs",
+        "dimension": 25,
+        "children": [
+          {
+            "id": "76de068ce7fecb9c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ba88cd5a8937035e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "59e05756961652a0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "507b74a3d317da84",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "411263d281e52e5b",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7259c642d8989e1c",
+        "type": "tabs",
+        "dimension": 38.333333333333336,
+        "children": [
+          {
+            "id": "3ea65b212301e7ec",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7d741a6282c31ac6",
+        "type": "tabs",
+        "dimension": 13.88888888888889,
+        "children": [
+          {
+            "id": "794c8a8a0dc4f764",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Mathematics/Calculus/Multivariable Calculus.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Multivariable Calculus"
+            }
+          }
+        ]
+      },
+      {
+        "id": "782505dec319c6c7",
+        "type": "tabs",
+        "dimension": 22.77777777777778,
+        "children": [
+          {
+            "id": "444d03037005dd64",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "6dee2f90b58ee79b",
+  "lastOpenFiles": [
+    "Token Reseller/Overview.md",
+    "Mathematics/Calculus/Order of Integration.md",
+    "Mathematics/Math.md",
+    "Mathematics/Calculus/Total Differential.md",
+    "Mathematics/Calculus/Multivariable Calculus.md",
+    "Daily/2026-05-30.md",
+    "Daily/2026-06-06.md",
+    "Token Reseller/Dextrous Hand.md",
+    "Pasted image 20260606130131.png",
+    "ProgressTracker.md",
+    "Excalidraw/tokenbiz.excalidraw.md",
+    "Mathematics/Calculus/Token Reseller.md",
+    "Token Reseller",
+    "Daily/2026-05-17.md",
+    "Daily/2026-05-28.md",
+    "Mathematics/Calculus/Double Integrals.md",
+    "Mathematics/Calculus/Chain Rule.md",
+    "Mathematics/Calculus/Total Differentials.md",
+    "Daily/2026-05-23.md",
+    "Mathematics/Calculus/Lagrange Multipler.md",
+    "Daily/2026-05-24.md",
+    "Mathematics/Calculus/Newton-Leibniz Theorem.md",
+    "Mathematics/Calculus/Single Variable Calculus.md",
+    "Mathematics/Calculus/Taylor Series.md",
+    "Mathematics/Calculus/Untitled.md",
+    "Mathematics/Calculus/Calculus.md",
+    "Mathematics/Calculus/Euler's Formular.md",
+    "Mathematics/Calculus/Euler's Identity.md",
+    "Robot",
+    "Misc",
+    "Daily",
+    "Physics",
+    "Control Theory",
+    "Mathematics/Differential Equations",
+    "Mathematics/Calculus",
+    "Untitled.base",
+    "Excalidraw",
+    "Untitled.canvas"
+  ]
+}
