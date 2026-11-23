@@ -1,0 +1,9 @@
+- A [[joint]] says how a [[body]] can move relative to its parent.
+- A [[joint]] has three ingredients, a type, an anchor and an axis.
+- A [[joint]] has 4 types, __hinge__, __slide__, __ball__, __free__. 
+- Each joint type introduce different number of states
+	- __hinge__: 1 qpos, 1qvel
+	- __slide__: 1 qpos, 1qvel
+	- __ball__: 4 qpos(quaternion) 3 qvel
+	- __free__: 7 qpos(position+quaternion) 6 qvel
+- A [[joint]] has 6 properties, __plain__, __damping__, __friction__, __spring__, __limit__, __armature__, __range__

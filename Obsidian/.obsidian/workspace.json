@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "1a818d8ed77bbbe4",
+    "type": "split",
+    "children": [
+      {
+        "id": "73b508dfefd62081",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "04bbd2623d7fdd2b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Learning/MuJoCo/MuJoCo Studio.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "MuJoCo Studio"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "09b468c8754dafca",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a6150a9c5c608cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "263a1b5f2007f8e5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ba0d3218e00abf84",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c7af9b6deea92f77",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2dfac662b2b218d8",
+    "type": "split",
+    "children": [
+      {
+        "id": "866c45e114b2ffb8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fcb18a74f557153f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Learning/MuJoCo/MuJoCo Studio.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "560a1312c2c70da7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Learning/MuJoCo/MuJoCo Studio.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3aa3d16e6f68fd8b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "66aa12244c134764",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d7e90676be80397b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Learning/MuJoCo/MuJoCo Studio.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "04bbd2623d7fdd2b",
+  "lastOpenFiles": [
+    "Learning/MuJoCo/joint.md",
+    "Learning/MuJoCo/MuJoCo Studio.md",
+    "Learning/Mathematics/Calculus/Integration By Parts.md",
+    "Learning/Mathematics/Calculus/Double Integrals.md",
+    "Learning/Mathematics/Calculus/Calculus.md",
+    "Learning/Mathematics/Calculus/Chain Rule.md",
+    "Learning/Daily/2026-05-15.md",
+    "Learning/Control Theory/Overview.md",
+    "Learning/Daily/2026-05-18.md",
+    "Learning/MuJoCo"
+  ]
+}
