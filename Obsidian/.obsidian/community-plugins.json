@@ -2,7 +2,9 @@
   "editing-toolbar",
   "obsidian-excalidraw-plugin",
   "obsidian-kanban",
-  "obsidian-git",
+  "obsidian-latex-suite",
   "table-editor-obsidian",
-  "obsidian-latex-suite"
+  "calendar",
+  "obsidian-style-settings"
+  
 ]

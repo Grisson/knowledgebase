@@ -21,7 +21,7 @@ e.g.
 * [[data.qacc]] stores resulting acclerations.
 * [[data.sensordata]] store sensor readings
 
-[[state(qpos)]] --[[mj_forward]]-->[[derived values(xpos)]]
+[[state(qpos)]] --([[mj_forward]])--> [[derived values(xpos)]]
 
 [[qacc]] = [[mj_forward]]([[qpos]], [[qvel]], [[ctrl]])
 [[qvel_next]] = [[qvel]] + [[qacc]] * dt
