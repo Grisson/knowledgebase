@@ -1,1 +1,1 @@
-It is an explicit search for good behavior.
+It is an explicit search for good behavior. It also the agent to improve knowledge for long-term benefit.

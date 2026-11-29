@@ -16,7 +16,7 @@ kanban-plugin: board
 ## In-Progress
 
 - [ ] [[Learning MuJoCo]]
-- [ ] 
+- [ ] Fundamentals of RL
 
 
 ## Completed

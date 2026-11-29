@@ -3,5 +3,6 @@
   "showLineNumber": false,
   "newFileLocation": "current",
   "attachmentFolderPath": "./assets",
-  "defaultViewMode": "preview"
+  "defaultViewMode": "preview",
+  "alwaysUpdateLinks": true
 }

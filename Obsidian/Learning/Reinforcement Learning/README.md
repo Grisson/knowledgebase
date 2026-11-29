@@ -1,6 +1,6 @@
 
 ## Single State Problem / Bandit Problem
-[[bandit problems]]
+[[Bandit Problem]]
 [[Markov Decision Processes]] 
 
 ## Finite Markov Decission Process 
