@@ -1,0 +1,1 @@
+Purely evaluative feedback indicates how good the action taken was, but no whether it was the best or the worst action possible. [[Evaluative feedback]] depends entirely on the action taken

@@ -1,0 +1,1 @@
+When denominator goes to infinity, by the law of large numbers, 𝑄𝑡(𝑎) converges to 𝑞∗(𝑎).
