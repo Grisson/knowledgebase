@@ -10,7 +10,7 @@ The numerical integrator advances the #state (`qpos`/`qvel`) and time to `mjData
 
 ## Nuances
 
-`mj_step` computes the derived values first and integrates last, so when it returns, `qpos`/`qvel` have moved one step ahead of everything derived from them.
+`mj_step` ==🟡computes the derived values first and integrates last==, so when it returns, `qpos`/`qvel` have moved one step ahead of everything derived from them.
 
 | Loop                                   | Fresh data when control is computed? |
 | -------------------------------------- | ------------------------------------ |
@@ -18,8 +18,11 @@ The numerical integrator advances the #state (`qpos`/`qvel`) and time to `mjData
 | `mj_step1`, set `d->ctrl`, `mj_step2`  | yes                                  |
 | `mj_forward`, set `d->ctrl`, `mj_step` | yes, at about 2x cost                |
 | set `d->ctrl`, `mj_step`               | Only `qpos`, `qvel`, `time`          |
-
+> [!example] 
+> 
+> 
 ```python
+
 import mujoco
 
 m = mujoco.MjModel.from_xml_string("""
@@ -75,5 +78,3 @@ while (d->time < 10) {
   mj_step(m, d); // calls mycontroller internally
 }
 ```
-
-Both Option 1 and Option 2 give controller __current__ derived data 

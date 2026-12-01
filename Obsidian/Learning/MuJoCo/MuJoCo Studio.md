@@ -1,3 +1,31 @@
+## State and Control
+MuJoCo has a well-defined #state which is closely related to the notion of a <u>dynamic system</u>. The <u>Dynamic Systems</u> are usually described in the general form
+$$ 
+\frac{dx}{dt} = f(t, x, u) \text{ where } \begin{cases} \text{t is the time}  \\
+x\text{ is state vector}  \\
+u\text{ is control vector}  \\
+f\text{ is the fucntion that computes the time-derivative of the state}
+\end{cases} 
+$$
+
+The #state is composed of both individual components and combination components. 
+### Physics state
+It contains the main quantities which are ==🔴time-integrated during stepping==. 
+- Position: ``mjData.qpo``
+- Velocity:  ``mjData.qvel``
+- Actuator Activation: ``mjData.act``
+- History Buffer: ``mjData.history``
+- Plastic State: ``mjData.plastic``
+- Time: ``mjData.time``
+- Plugin state:
+
+### User Inputs
+* Control: ``mjData.ctrl``
+* User Data: ``mjData.userdata``
+
+## Simulation Loop
+![[mj_step]]
+
 
 [[body]] is a moving reference frame with mass. It has no shape, is invisible and cannot collide.
 A [[joint]] says how a [[body]] can move relative to its parent.

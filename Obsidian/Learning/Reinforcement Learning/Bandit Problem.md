@@ -27,6 +27,9 @@ The __value__ of an arbitrary action *a*, denoted as  $$ q_{*}(a) \doteq \mathbb
 ## Incremental Implementation
 ![[incremental implementation]]
 
+Nonstationary Problem
+Exponential Recency-Weighted Average
+
 
 ## Exploration-Exploitation Tradeoff
 ![[Exploration-Exploitation Tradeoff]]

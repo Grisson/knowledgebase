@@ -11,6 +11,10 @@ kanban-plugin: board
 - [ ] Nano Hand
 - [ ] SO-ARM101
 - [ ] MicroDuck
+- [ ] Reinforcement Learning for Robotics on YT
+- [ ] VLA
+- [ ] ROS2 In Real Bot
+- [ ] Jacobians
 
 
 ## In-Progress

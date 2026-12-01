@@ -5,7 +5,7 @@
   "aiDefaultMaxResponseTokens": 0,
   "aiDefaultMultimodalModel": "gpt-6.1-terra",
   "aiDefaultTextModel": "gpt-6-luna",
-  "aiEnabled": true,
+  "aiEnabled": false,
   "aiImageModelConfigs": {
     "gemini-3-pro-image": {
       "model": "gemini-3-pro-image",
