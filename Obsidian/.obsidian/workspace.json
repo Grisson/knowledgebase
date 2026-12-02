@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Learning/Reinforcement Learning/Markov Decision Processes.md",
+                "file": "Learning/Reinforcement Learning/Value Function.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Markov Decision Processes"
+              "title": "Value Function"
             },
             "group": "6b0c556def892d07"
           },
@@ -62,12 +62,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Learning/Reinforcement Learning/Markov Decision Processes.md",
+                "file": "Learning/Reinforcement Learning/Value Function.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Markov Decision Processes"
+              "title": "Value Function"
             },
             "group": "6b0c556def892d07"
           }
@@ -272,33 +272,34 @@
   },
   "active": "04bbd2623d7fdd2b",
   "lastOpenFiles": [
-    "Learning Path.md",
     "Learning/Reinforcement Learning/Markov Decision Processes.md",
-    "Learning/Reinforcement Learning/README.md",
-    "Learning/Reinforcement Learning/Bandit Problem.md",
+    "Learning/Reinforcement Learning/Instructive Feedback.md",
+    "Learning/Reinforcement Learning/incremental implementation.md",
+    "Learning/Reinforcement Learning/greedy action selection.md",
     "Learning/Reinforcement Learning/Exploration-Exploitation Tradeoff.md",
+    "Learning/Reinforcement Learning/Exploitation.md",
+    "Learning/Reinforcement Learning/Evaluative Feedback.md",
+    "Learning/Reinforcement Learning/README.md",
+    "Learning/Reinforcement Learning/Temporal Difference Learning.md",
+    "Learning/Reinforcement Learning/sample-average method.md",
+    "Learning/Reinforcement Learning/Monte Carlo Methods.md",
+    "Learning/Reinforcement Learning/Bandit Problem.md",
+    "Learning/Reinforcement Learning/Value Function.md",
     "Learning/Reinforcement Learning/Decayed Pass Rewards.md",
+    "Learning/Reinforcement Learning/action-value method.md",
+    "Learning/Token Reseller/Overview.md",
+    "Robot/Dextrous Hand.md",
+    "Learning Path.md",
+    "Robot",
     "Learning/MuJoCo/MuJoCo Studio.md",
     "Learning/MuJoCo/mj_step.md",
-    "Learning/Reinforcement Learning/greedy action selection.md",
     "Learning/Reinforcement Learning/Exploration.md",
-    "Learning/Reinforcement Learning/Exploitation.md",
     "Learning/Reinforcement Learning/Dynamic Programming.md",
-    "Learning/Reinforcement Learning/action-value method.md",
-    "Learning/Reinforcement Learning/incremental implementation.md",
     "Learning/Reinforcement Learning/decaied pass rewards.md",
-    "Learning/Reinforcement Learning/sample-average method.md",
-    "Learning/Reinforcement Learning/Evaluative Feedback.md",
-    "Learning/Reinforcement Learning/Temporal Difference Learning.md",
-    "Learning/Reinforcement Learning/Monte Carlo Methods.md",
-    "Learning/Reinforcement Learning/Instructive Feedback.md",
     "Learning/Reinforcement Learning",
     "collision detection.md",
     "Learning MuJoCo.md",
     "Learning/MuJoCo/mj_forward.md",
-    "Learning/MuJoCo/qvel.md",
-    "Learning/MuJoCo/joint.md",
-    "Learning/Mathematics/Calculus/Integration By Parts.md",
     "Learning/MuJoCo"
   ]
 }

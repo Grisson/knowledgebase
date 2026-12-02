@@ -15,6 +15,8 @@ kanban-plugin: board
 - [ ] VLA
 - [ ] ROS2 In Real Bot
 - [ ] Jacobians
+- [ ] Dextrous Hand
+- [ ] 机器人动力学(交大桂凯)
 
 
 ## In-Progress
