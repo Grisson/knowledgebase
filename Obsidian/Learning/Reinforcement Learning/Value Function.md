@@ -26,3 +26,5 @@ $$
 q_{\pi}(s,a) \doteq E_{\pi}[G_{t}|S_{t}=s, A_{t}=a]
 $$
 
+## Bellman Equation
+

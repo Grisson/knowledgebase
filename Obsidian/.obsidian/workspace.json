@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RTOS/README.md",
+                "file": "Robot/So-Arm 101/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -62,7 +62,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RTOS/README.md",
+                "file": "Robot/So-Arm 101/README.md",
                 "mode": "preview",
                 "source": false
               },
@@ -272,6 +272,10 @@
   },
   "active": "04bbd2623d7fdd2b",
   "lastOpenFiles": [
+    "Learning/Reinforcement Learning/Value Function.md",
+    "Robot/So-Arm 101/README.md",
+    "Robot/So-Arm 101",
+    "RTOS/README.md",
     "Learning/Reinforcement Learning/Markov Decision Processes.md",
     "Learning/Reinforcement Learning/Instructive Feedback.md",
     "Learning/Reinforcement Learning/incremental implementation.md",
@@ -279,7 +283,6 @@
     "Learning/Reinforcement Learning/Exploration-Exploitation Tradeoff.md",
     "Learning/Reinforcement Learning/Exploitation.md",
     "Learning/Reinforcement Learning/Evaluative Feedback.md",
-    "RTOS/README.md",
     "RTOS",
     "Learning Path.md",
     "Learning/Reinforcement Learning/README.md",
@@ -287,7 +290,6 @@
     "Learning/Reinforcement Learning/sample-average method.md",
     "Learning/Reinforcement Learning/Monte Carlo Methods.md",
     "Learning/Reinforcement Learning/Bandit Problem.md",
-    "Learning/Reinforcement Learning/Value Function.md",
     "Learning/Reinforcement Learning/Decayed Pass Rewards.md",
     "Learning/Reinforcement Learning/action-value method.md",
     "Learning/Token Reseller/Overview.md",
@@ -300,11 +302,6 @@
     "Learning/Reinforcement Learning/Dynamic Programming.md",
     "Learning/Reinforcement Learning/decaied pass rewards.md",
     "Learning/Reinforcement Learning",
-    "collision detection.md",
-    "Learning MuJoCo.md",
-    "Learning/MuJoCo/mj_forward.md",
-    "Learning/MuJoCo/qvel.md",
-    "Learning/MuJoCo/joint.md",
     "Learning/MuJoCo"
   ]
 }
