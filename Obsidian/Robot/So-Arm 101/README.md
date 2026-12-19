@@ -36,7 +36,8 @@ All six follower joints take the same 1:345 servo: C001 in the 7.4 V kit, or C01
 > The script set follower & leader motor IDs from Gripper(6) down to Shoulder Pan(1)
 
 
-## Install Lerobot 
+## Install Softwares 
+### Install from LeRobot Source
 ```bash
 # install python 3.12
 sudo add-apt-repository ppa:deadsnakes/ppa -y
@@ -65,4 +66,18 @@ sudo apt install -y python3.12 python3.12-venv python3.12-dev
 cd ~/lerobot && rm -rf .venv
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -U pip && pip install -e ".[all]"
+```
+
+```bash
+# install ffmpeg
+sudo apt install -y ffmpeg
+```
+
+### Install LeRobot UI
+```bash
+python3.12 -m venv ~/lelab
+source ~/lelab/bin/activate
+pip install -U pip
+pip install "git+https://github.com/huggingface/leLab.git"
+lelab
 ```
