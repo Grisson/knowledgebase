@@ -36,3 +36,9 @@ All six follower joints take the same 1:345 servo: C001 in the 7.4 V kit, or C01
 > The script set follower & leader motor IDs from Gripper(6) down to Shoulder Pan(1)
 
 
+## Assemble Follower
+1.  Connect the cable to shoulder motor
+2. Fit the upper horn to motor 1 and secure its center with one *M3×6*
+> [!note] one horn has teeth. The other doesn't
+3. 
+
