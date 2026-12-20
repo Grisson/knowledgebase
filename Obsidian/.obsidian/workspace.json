@@ -13,13 +13,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Robot/Dextrous Hand.md",
+                "file": "Learning/LeRobot/# Dataset.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dextrous Hand"
-            }
+              "title": "# Dataset"
+            },
+            "group": "5d1717381e3ec395"
           },
           {
             "id": "e2271b9fb4ea9282",
@@ -34,6 +35,27 @@
               "icon": "lucide-file",
               "title": "Exploitation"
             }
+          }
+        ]
+      },
+      {
+        "id": "14388c7bb3a9bcdf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "44a3e7c59da5af8b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Learning/LeRobot/# Dataset.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "# Dataset"
+            },
+            "group": "5d1717381e3ec395"
           }
         ]
       }
@@ -236,6 +258,9 @@
   },
   "active": "eab693a28299b742",
   "lastOpenFiles": [
+    "Robot/Dextrous Hand.md",
+    "Learning/LeRobot/# Dataset.md",
+    "Learning/LeRobot",
     "Learning/MuJoCo/MuJoCo Parallel Training.md",
     "Learning/MuJoCo/mj_step.md",
     "Learning/Pasted image 20260606130131.png",
@@ -260,12 +285,10 @@
     "Learning/Reinforcement Learning/Decayed Pass Rewards.md",
     "Learning/Reinforcement Learning/action-value method.md",
     "Learning/Token Reseller/Overview.md",
-    "Robot/Dextrous Hand.md",
     "Learning Path.md",
     "Robot",
     "Learning/MuJoCo/MuJoCo Studio.md",
     "Learning/Reinforcement Learning/Exploration.md",
-    "Learning/Reinforcement Learning/Dynamic Programming.md",
     "Learning/Reinforcement Learning",
     "Learning/MuJoCo"
   ]
